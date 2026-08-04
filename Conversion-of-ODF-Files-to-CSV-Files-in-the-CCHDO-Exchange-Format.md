@@ -1,5 +1,7 @@
-Ocean Data Format (ODF) files were converted into Comma-Separated Values (CSV) files following the CLIVAR and Carbon Hydrographic Data Office (CCHDO) Exchange Format, which is one of the recommended standard for the storage and exchange of oceanographic data. The conversion was performed using the odf2exchange Python utility, a component of the datashop_toolbox developed by Jeffrey Jackson. The datashop_toolbox is a Python-based data processing and quality control (QC) toolbox developed by the Ocean Data Information Section (ODIS) at the Bedford Institute of Oceanography (BIO), Fisheries and Oceans Canada (DFO).
-The conversion workflow consisted of the following steps:
+Ocean Data Format (ODF) files were converted into Comma-Separated Values (CSV) files following the CLIVAR and Carbon Hydrographic Data Office (CCHDO) Exchange Format, which is one of the recommended standard for the storage and exchange of oceanographic data. The conversion was performed using the odf2exchange Python utility, a component of the datashop_toolbox developed by Jeffrey Jackson. The datashop_toolbox is a Python-based data processing and quality control (QC) toolbox developed by the Ocean Data Information Section (ODIS) at the Bedford Institute of Oceanography (BIO), Fisheries and Oceans Canada (DFO).  
+
+The conversion workflow consisted of the following steps:  
+
 1. Installation of the Data Processing Toolbox  
 
 The datashop_toolbox package was downloaded from https://github.com/jeff-jackson-dfo/datashop_toolbox  and installed along with all required Python dependencies. This toolbox provides a collection of scripts and utilities for processing oceanographic datasets, performing quality control, and converting ODF files into standardized exchange formats.
