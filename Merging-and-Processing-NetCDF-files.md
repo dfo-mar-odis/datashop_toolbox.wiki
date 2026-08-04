@@ -114,7 +114,8 @@ To synchronize the processed JC291 TSG, SURFMET, and GPS datasets using a common
 
 Create a  data directory and load the three processed .rda datasets generated from the previous workflows:
 > Load RDA data:
-```data_dir <- "C:/Users/Name/Documents/Data"
+```
+data_dir <- "C:/Users/Name/Documents/Data"
 load(paste(data_dir, 'tsg_all_JC291.rda', sep = '/'))
 load(paste(data_dir, 'surf_all_JC291.rda', sep = '/'))
 load(paste(data_dir, 'gps_all_JC291.rda', sep = '/'))
