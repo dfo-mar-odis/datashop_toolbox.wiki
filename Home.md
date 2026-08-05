@@ -1,4 +1,4 @@
 Welcome to the datashop_toolbox wiki!
 
-* [ODF to CSV file conversion](odf-to-csv-file-conversion)
-* [Merging and processing NetCDF files](merging-netcdf-files)
+* [ODF to CSV file conversion](Conversion-of-ODF-Files-to-CSV-Files-in-the-CCHDO-Exchange-Format)
+* [Merging and processing NetCDF files](Merging-and-Processing-NetCDF-files)
