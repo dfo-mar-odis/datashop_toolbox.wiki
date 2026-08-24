@@ -36,3 +36,20 @@ The conversion process was performed for all available CTD datasets from the yea
 6.	Generation and Storage of Output Files  
 
 Upon successful completion of each processing run, the script automatically generated an output folder containing the converted CSV exchange files. These files were reviewed and subsequently transferred to the designated CCHDO directory located on the IN drive for storage, further processing, and distribution.
+
+# Python Script : convert_odf.py
+
+```python
+from pathlib import Path
+from datashop_toolbox.odf_to_exchange_format import odf2exchange
+
+
+def main():
+    odf_path = Path("C:/DFO-MPO/odf_files/2022/")
+    odf2exchange(odf_path, '*_DN.ODF')
+    # odf2exchange(odf_path, 'D*.ODF')
+
+
+if __name__ == "__main__":
+    main()
+```
