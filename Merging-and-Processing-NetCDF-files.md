@@ -1,8 +1,14 @@
+Introduction 
+
 Four separate R scripts were executed, each designed to perform a specific data-processing task. These workflows included merging multiple TSG (Thermosalinograph) NetCDF (Network Common Data Form) files, processing SURFMET (Surface Meteorological) data, processing GPS (Global Positioning System) data, and synchronizing the processed datasets into a single integrated underway dataset. All R scripts used for these processes are stored in the following directory:  
 
 R:\Science\BIODataSvc\IN\JC291\Scripts\
 
-Before running the scripts in R, the required directory structure must be established, including the creation of a working directory and a data directory. The working directory serves as the main location for storing the generated output files, while the data directory contains subfolders designated for the processed datasets produced by each workflow (e.g., TSG, SURFMET , and GPS Data). Establishing these directories prior to script execution ensures that the scripts can correctly access input files and save the processed outputs in their designated locations.
+Before running the scripts in R, the required directory structure must be established, including the creation of a working directory and a data directory. The working directory serves as the main location for storing the generated output files, while the data directory contains subfolders designated for the processed datasets produced by each workflow (e.g., TSG, SURFMET, and GPS Data). Establishing these directories prior to script execution ensures that the scripts can correctly access input files and save the processed outputs in their designated locations.Each step has its own specific objective.
+
+Purpose 
+
+The goal of the steps outlined below is to produce a consolidated dataset suitable for archiving. The datasets are reviewed to ensure that they are complete, properly structured, and consistently organized.
 
 ## 1. Merging JC291 Thermosalinograph (TSG) Data.
 
