@@ -1,4 +1,9 @@
-Ocean Data Format (ODF) files were converted into Comma-Separated Values (CSV) files following the CLIVAR and Carbon Hydrographic Data Office (CCHDO) Exchange Format, which is one of the recommended standard for the storage and exchange of oceanographic data. The conversion was performed using the odf2exchange Python utility, a component of the datashop_toolbox developed by Jeffrey Jackson. The datashop_toolbox is a Python-based data processing and quality control (QC) toolbox developed by the Ocean Data Information Section (ODIS) at the Bedford Institute of Oceanography (BIO), Fisheries and Oceans Canada (DFO).  
+Introduction
+
+Ocean Data Format (ODF) files were converted into Comma-Separated Values (CSV) files following the CLIVAR and Carbon Hydrographic Data Office (CCHDO) Exchange Format, which is one of the recommended standards for the storage and exchange of these oceanographic data. The conversion was performed using the odf2exchange Python utility, a component of the datashop_toolbox developed by Jeffrey Jackson. The datashop_toolbox is a Python-based data processing and quality control (QC) toolbox developed by the Ocean Data Information Section (ODIS) at the Bedford Institute of Oceanography (BIO), Fisheries and Oceans Canada (DFO).  
+
+Purpose
+The goal of this task is to convert ODF files into CSV files in the CCHDO Exchange Format to support standardized data storage, long-term preservation, and subsequent data management.
 
 The conversion workflow consisted of the following steps:  
 
@@ -37,7 +42,9 @@ The conversion process was performed for all available CTD datasets from the yea
 
 Upon successful completion of each processing run, the script automatically generated an output folder containing the converted CSV exchange files. These files were reviewed and subsequently transferred to the designated CCHDO directory located on the IN drive for storage, further processing, and distribution.
 
-# Python Script : convert_odf.py
+
+
+# Python Script: convert_odf.py
 
 ```python
 from pathlib import Path
