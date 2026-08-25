@@ -41,8 +41,7 @@ The conversion process was performed for all available CTD datasets from the yea
 
 6.	Generation and Storage of Output Files  
 
-Upon successful completion of each processing run, the script automatically generated an output folder containing the converted CSV exchange files. These files were reviewed and subsequently transferred to the designated CCHDO directory located on the IN drive for storage, further processing, and distribution.
-
+Upon successful completion of each processing run, the script automatically generated an output folder containing the converted CSV exchange files. The files were reviewed and subsequently transferred to the designated CCHDO directory located on the IN drive for Quality Control (QC) before being submitted to CCHDO for archiving and subsequent distribution.
 
 
 # Python Script: convert_odf.py
