@@ -39,7 +39,7 @@ Once activated, the virtual environment name appeared at the beginning of the co
 
 After the virtual environment was activated, the convert_odf.py script was executed. The script processed the ODF files and converted them into CSV files formatted according to the CCHDO Exchange specification. The conversion was performed specifically for the downcast (_DN) ODF files associated with each research mission.  
 
-## 5.	Processing Multiple Missions and Years  
+## 5.	Processing Data across Multiple Missions and Years  
 
 The conversion process was performed for all available CTD datasets from the years 2018–2020 and 2022–2025. Before each processing run, the year specified in the script was updated to match the mission being processed, ensuring that the correct set of ODF files was selected for conversion. This process was repeated for each mission until all available datasets for the corresponding years had been successfully converted into the CCHDO Exchange CSV format.  
 
