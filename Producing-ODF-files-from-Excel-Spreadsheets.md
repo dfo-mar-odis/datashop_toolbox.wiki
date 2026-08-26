@@ -1,8 +1,17 @@
 # Producing ODF files from Excel Spreadsheets for BBMP Data (1993-1998).
 
+## Introduction
+
+This task involves converting Bedford Basin Monitoring Program (BBMP) data from Excel spreadsheets for the period 1993–1998 into Ocean Data Format (ODF) files. The conversion ensures that the historical datasets are standardized, consistently structured, and prepared for integration into the broader data management and archiving workflow. The resulting ODF files provide a structured format that supports data preservation, quality control, subsequent processing, analysis, and future use. The Python script used to perform the conversion is provided below.
+
+## Purpose  
+
+The purpose of this task is to ensure that generated data are systematically reviewed, organized, and prepared for archiving. The data are stored in a structured and accessible format to support proper preservation, efficient retrieval, subsequent processing and analysis, and future use.
+
+
 ## Objective
 
-To convert  Conductivity, Temperature and Depth (CTD) data stored in Excel (.xls) for Bedford Basin monitoring program (BBMP) files (1993–1998) into standardized Ocean Data Format (ODF) files by cleaning, organizing, and restructuring the datasets. The process aimed to group observations by sampling event, apply standardized parameter codes and metadata, and generate individual ODF files for each CTD cast to ensure consistent data formatting and facilitate future data processing and analysis.
+To convert Conductivity, Temperature and Depth (CTD) data stored in Excel (.xls) for Bedford Basin monitoring program (BBMP) files (1993–1998) into standardized Ocean Data Format (ODF) files by cleaning, organizing, and restructuring the datasets. The process aimed to group observations by sampling event, apply standardized parameter codes and metadata, and generate individual ODF files for each CTD cast to ensure consistent data formatting and facilitate future data processing and analysis.
 
 ### Step 1: Prepare the Working Environment
 
@@ -15,6 +24,10 @@ After the working environment was prepared, the conversion script was executed. 
 ### Step 3: Verify the Output
 
 Upon successful completion of the conversion process, the generated ODF files were automatically saved to the folder predefined in the script. The output directory was then reviewed to confirm that the files were created successfully and that a separate ODF file was generated for each CTD event.
+
+## Conclusion
+
+The output files will undergo quality control (QC) to ensure that they are complete, accurate, and properly formatted. Following QC, the finalized files will be archived for future use.
 
 ## Python Script: bbmp_excel_to_odf.py
 ```python
