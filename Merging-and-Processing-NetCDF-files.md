@@ -160,6 +160,7 @@ Once the script is executed, it automatically:
 
 The processed and calibrated dataset was saved as surf_all_JC291.rda in the specified working directory. This output file contains the complete merged JC291 SURFMET dataset.
 
+## R Scripts:
 ### 2_JC291_ShipSURFMETData.R  
 ```R
 
@@ -310,6 +311,10 @@ The script automatically located all GPS netCDF files containing  POSMV_GPS, rea
 
 After all GPS files had been processed, the extracted data were merged into a single dataset and sorted chronologically using the datetime field to create a continuous GPS record for the entire JC291 mission. The final dataset was saved as gps_all_JC291.rda in the specified working directory.
 
+## R Scripts:
+### 2_JC291_ShipGPSData.R  
+```R
+
 library(ncdf4)
 library(dplyr)
 library(purrr)
@@ -358,7 +363,7 @@ read_gps <- function(file) {
   
   datetime <- as.POSIXct(time_raw * 86400, origin = time_origin, tz = "UTC")
   
-  # Extract variables of interest and collate into data table:
+# Extract variables of interest and collate into data table:
   lat  <- ncvar_get(nc, "lat")
   long  <- ncvar_get(nc, "long")
   gndspeed <- ncvar_get(nc, "gndspeed")
