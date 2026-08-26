@@ -278,7 +278,6 @@ save(surf_all, file = paste(data_dir, 'surf_all_JC291.rda', sep = '/'))
 ```
 
 
-
 ## 3. Processing and Merging JC291 GPS Data
 
 ## Objective
@@ -311,26 +310,23 @@ The script automatically located all GPS netCDF files containing  POSMV_GPS, rea
 
 After all GPS files had been processed, the extracted data were merged into a single dataset and sorted chronologically using the datetime field to create a continuous GPS record for the entire JC291 mission. The final dataset was saved as gps_all_JC291.rda in the specified working directory.
 
-
 library(ncdf4)
 library(dplyr)
 library(purrr)
 library(lubridate)
 library(readr)
 
-
 ################
 ##### GPS ######
 ################
+ # The James Cook's primary GNSS positioning system and the NOC recommends to use is posMV. The posMV files can be 
+ # found in the two following formats:
 
-# The James Cook's primary GNSS positioning system and the NOC recommends to use is posMV. The posMV files can be 
-# found in the two following formats:
+ # netCDF: \\ent.dfo-mpo.ca\ATLShares\Science\BIODataSvc\SRC\2020s\2026\JC291\Ship_Systems\Data\TechSAS\NetCDF\GPS
+ # csv: \\ent.dfo-mpo.ca\ATLShares\Science\BIODataSvc\SRC\2020s\2026\JC291\Ship_Systems\Data\TechSAS\NMEA\mvpos
 
-# netCDF: \\ent.dfo-mpo.ca\ATLShares\Science\BIODataSvc\SRC\2020s\2026\JC291\Ship_Systems\Data\TechSAS\NetCDF\GPS
-# csv: \\ent.dfo-mpo.ca\ATLShares\Science\BIODataSvc\SRC\2020s\2026\JC291\Ship_Systems\Data\TechSAS\NMEA\mvpos
-
-# The netCDF file naming convention you want to pull is 20260421-213038-position-POSMV_GPS.
-# Let's work with the netcdf version.
+ # The netCDF file naming convention you want to pull is 20260421-213038-position-POSMV_GPS.
+ # Let's work with the netcdf version.
 
 
 # Test to look at attributes of first file:
