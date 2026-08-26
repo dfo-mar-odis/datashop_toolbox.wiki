@@ -319,6 +319,7 @@ library(readr)
 ################
 ##### GPS ######
 ################
+
  # The James Cook's primary GNSS positioning system and the NOC recommends to use is posMV. The posMV files can be 
  # found in the two following formats:
 
@@ -371,8 +372,6 @@ read_gps <- function(file) {
 
 gps_all <- map_dfr(gps_files, read_gps) %>%
   arrange(datetime)
-
-
 
 #### Store gps_all as an RDA file:
 
