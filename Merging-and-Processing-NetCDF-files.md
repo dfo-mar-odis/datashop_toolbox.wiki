@@ -7,7 +7,7 @@ Before running the scripts in R, the required directory structure must be establ
 
 ## Purpose 
 
-The goal of this task is to produce a consolidated dataset suitable for archiving. The datasets are reviewed to ensure that they are complete, properly structured, and consistently organized.
+The goal of this task is to produce consolidated datasets for Thermosalinograph (TSG), Surface Meteorological (SURFMET), and Global Positioning System (GPS) data for archiving and future use. The processed datasets are reviewed to ensure that they are complete, properly structured, and consistently organized before being archived
 
 ## 1. Merging JC291 Thermosalinograph (TSG) Data.
 
