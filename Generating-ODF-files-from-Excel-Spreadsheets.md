@@ -1,4 +1,4 @@
-# Producing ODF files from Excel Spreadsheets for BBMP Data (1993-1998).
+# Generating ODF files from Excel Spreadsheets for BBMP Data (1993-1998).
 
 ## Introduction
 
