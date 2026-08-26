@@ -123,15 +123,6 @@ test = 22
 save(tsg_all, file="test.txt")
 print(tsg_all)
 ```
-### 2_JC291_ShipSURFMETData.R  
-```R
-
-library(ncdf4)
-library(dplyr)
-library(purrr)
-library(lubridate)
-library(readr)
-
 
 
 ## 2. Processing and Merging JC291 SURFMET Data
@@ -168,6 +159,15 @@ Once the script is executed, it automatically:
 ## Step 4: Save the Output
 
 The processed and calibrated dataset was saved as surf_all_JC291.rda in the specified working directory. This output file contains the complete merged JC291 SURFMET dataset.
+
+### 2_JC291_ShipSURFMETData.R  
+```R
+
+library(ncdf4)
+library(dplyr)
+library(purrr)
+library(lubridate)
+library(readr)
 
 ####################
 ##### SURFMET ######
