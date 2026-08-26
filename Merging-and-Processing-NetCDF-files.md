@@ -312,7 +312,7 @@ The script automatically located all GPS netCDF files containing  POSMV_GPS, rea
 After all GPS files had been processed, the extracted data were merged into a single dataset and sorted chronologically using the datetime field to create a continuous GPS record for the entire JC291 mission. The final dataset was saved as gps_all_JC291.rda in the specified working directory.
 
 ## R Scripts:
-### 2_JC291_ShipGPSData.R  
+### 3_JC291_ShipGPSData.R  
 ```R
 
 library(ncdf4)
@@ -420,6 +420,7 @@ After loading the datasets, run the R script to prepare them for merging. During
 Once the datasets had been synchronized, the script merged the TSG, SURFMET, and GPS datasets using the rounded datetime field, with the TSG dataset serving as the primary dataset. This produced a single collated underway dataset containing synchronized measurements from all three systems. The merged dataset was then exported as JC291_CollatedUnderwayData.csv. 
 
 
+## R Scripts:
 ## 4_JC291_Join_and_plot.R
 ```R
 # Read in RRS James Cook TSG and NMEA data (netCDF files) from JC290
