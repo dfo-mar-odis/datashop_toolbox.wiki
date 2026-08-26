@@ -309,6 +309,12 @@ The script automatically located all GPS netCDF files containing  POSMV_GPS, rea
 
 After all GPS files had been processed, the extracted data were merged into a single dataset and sorted chronologically using the datetime field to create a continuous GPS record for the entire JC291 mission. The final dataset was saved as gps_all_JC291.rda in the specified working directory.
 
+library(ncdf4)
+library(dplyr)
+library(purrr)
+library(lubridate)
+library(readr)
+
 ################
 ##### GPS ######
 ################
@@ -378,20 +384,6 @@ if(!dir.exists(data_dir)){
 }
 
 save(gps_all, file = paste(data_dir, 'gps_all_JC291.rda', sep = '/'))
-
-```
-
-### 4_JC291_Join_and_plot.R
-```R
-# Read in RRS James Cook TSG and NMEA data (netCDF files) from JC290
-
-library(ncdf4)
-library(dplyr)
-library(purrr)
-library(lubridate)
-library(readr)
-library(oce)
-library(ocedata)
 
 
 ## 4. Joining and Visualizing JC291 Underway Data
