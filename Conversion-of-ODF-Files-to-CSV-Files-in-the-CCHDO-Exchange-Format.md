@@ -1,10 +1,14 @@
 ## Introduction
 
-Ocean Data Format (ODF) files were converted into Comma-Separated Values (CSV) files following the CLIVAR and Carbon Hydrographic Data Office (CCHDO) Exchange Format, which is one of the recommended standards for the storage and exchange of these oceanographic data. The conversion was performed using the odf2exchange Python utility, a component of the datashop_toolbox developed by Jeffrey Jackson. The datashop_toolbox is a Python-based data processing and quality control (QC) toolbox developed by the Ocean Data Information Section (ODIS) at the Bedford Institute of Oceanography (BIO), Fisheries and Oceans Canada (DFO).  
+Ocean Data Format (ODF) files were converted into Comma-Separated Values (CSV) files following the CLIVAR and Carbon Hydrographic Data Office (CCHDO) Exchange Format, which is one of the recommended standards for the storage and exchange of these oceanographic data. The conversion was performed using the odf2exchange Python utility, a component of the datashop_toolbox developed by Jeffrey Jackson. The datashop_toolbox is a Python-based data processing and quality control (QC) toolbox developed by the Ocean Data Information Section (ODIS) at the Bedford Institute of Oceanography (BIO), Fisheries and Oceans Canada (DFO). The Python script used to perform this conversion is provided below.
 
 ## Purpose
 
 The goal of this task is to convert ODF files into CSV files in the CCHDO Exchange Format to support standardized data storage, long-term preservation, and subsequent data management.
+
+## Objective 
+
+Transform ODF files into CCHDO-formatted CSV files using Python.
 
 ## The conversion workflow consisted of the following steps:  
 
@@ -43,6 +47,10 @@ The conversion process was performed for all available CTD datasets from the yea
 
 Upon successful completion of each processing run, the script automatically generated an output folder containing the converted CSV exchange files. The files were reviewed and subsequently transferred to the designated CCHDO directory located on the IN drive for Quality Control (QC) before being submitted to CCHDO for archiving and subsequent distribution.
 
+## Conclusion
+
+
+The ODF files for the available CTD datasets from 2018–2020 and 2022–2025 were successfully converted into CSV files following the CCHDO Exchange Format using the odf2exchange Python utility within the datashop_toolbox. The resulting CSV files were reviewed and transferred to the designated CCHDO directory on the IN drive for quality control (QC). Following QC, the finalized files will be prepared for submission to CCHDO for long-term archiving and subsequent distribution and use.
 
 # Python Script: convert_odf.py
 
