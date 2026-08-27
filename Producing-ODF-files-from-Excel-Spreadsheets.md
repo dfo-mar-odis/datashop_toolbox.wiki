@@ -6,7 +6,7 @@ This task involves converting Bedford Basin Monitoring Program (BBMP) data from 
 
 ## Purpose  
 
-The purpose of this task is to ensure that generated data are systematically reviewed, organized, and prepared for archiving. The data are stored in a structured and accessible format to support proper preservation, efficient retrieval, subsequent processing and analysis, and future use.
+The purpose of this task is to ensure that generated data are systematically reviewed, organized, and prepared for archiving. The data are stored in a structured and accessible format to support proper preservation, efficient retrieval, subsequent processing, analysis, and future use.
 
 
 ## Objective
